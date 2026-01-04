@@ -1,0 +1,1260 @@
+ [ {
+    "id" : 1,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.5929174315967876, 42.93054176611842 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "1951",
+      "laginketapuntuapuntodemuestreo" : "PM1-ISLA DE ZUAZUA-EMBALSE ULLIBARRI GAMBOA ARRAZUA-UBARRUNDIA 02 ",
+      "aekodeacodigoccaa" : "CPV01008B1",
+      "eurostatkodeacodigoeurostat" : "ES21100008C01008B1",
+      "bainueremuazonadebano" : "EMBALSE ULLIBARRI GAMBOA ARRAZUA-UBARRUNDIA 02 - ISLA DE ZUAZUA",
+      "bgmsckodeacodigomsczb" : "1619",
+      "eustatkodeacodigoeustat" : "1008",
+      "udalerriamunicipio" : "Arratzua-Ubarrundia",
+      "lurraldearenkodeacodigoterritorio" : "01",
+      "lurraldeaterritorio" : "Araba/Álava",
+      "hurrenkeraorden" : "32"
+    }
+  }, {
+    "id" : 2,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.5885378588410273, 42.95331818155821 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2115",
+      "laginketapuntuapuntodemuestreo" : "PM1-LANDA 1-EMBALSE ULLIBARRI GAMBOA ARRAZUA-UBARRUNDIA 03",
+      "aekodeacodigoccaa" : "CPV01008C1",
+      "eurostatkodeacodigoeurostat" : "ES21100008C01008C1",
+      "bainueremuazonadebano" : "EMBALSE ULLIBARRI GAMBOA ARRAZUA-UBARRUNDIA 03 - LANDA 1",
+      "bgmsckodeacodigomsczb" : "1746",
+      "eustatkodeacodigoeustat" : "1008",
+      "udalerriamunicipio" : "Arratzua-Ubarrundia",
+      "lurraldearenkodeacodigoterritorio" : "01",
+      "lurraldeaterritorio" : "Araba/Álava",
+      "hurrenkeraorden" : "33"
+    }
+  }, {
+    "id" : 3,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.5879527827120747, 42.95097473821944 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2114",
+      "laginketapuntuapuntodemuestreo" : "PM1-LANDA 2-EMBALSE ULLIBARRI GAMBOA ARRAZUA-UBARRUNDIA 04",
+      "aekodeacodigoccaa" : "CPV01008D1",
+      "eurostatkodeacodigoeurostat" : "ES21100008C01008D1",
+      "bainueremuazonadebano" : "EMBALSE ULLIBARRI GAMBOA ARRAZUA-UBARRUNDIA 04 - LANDA 2",
+      "bgmsckodeacodigomsczb" : "1747",
+      "eustatkodeacodigoeustat" : "1008",
+      "udalerriamunicipio" : "Arratzua-Ubarrundia",
+      "lurraldearenkodeacodigoterritorio" : "01",
+      "lurraldeaterritorio" : "Araba/Álava",
+      "hurrenkeraorden" : "3"
+    }
+  }, {
+    "id" : 4,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.5427020229329123, 42.90832547194674 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2116",
+      "laginketapuntuapuntodemuestreo" : "PM1-GARAIO 1-EMBALSE ULLIBARRI GAMBOA BARRUNDIA 02 ",
+      "aekodeacodigoccaa" : "CPV01013B1",
+      "eurostatkodeacodigoeurostat" : "ES21100013C01013B1",
+      "bainueremuazonadebano" : "EMBALSE ULLIBARRI GAMBOA BARRUNDIA 02 - GARAIO 1",
+      "bgmsckodeacodigomsczb" : "1748",
+      "eustatkodeacodigoeustat" : "1013",
+      "udalerriamunicipio" : "Barrundia",
+      "lurraldearenkodeacodigoterritorio" : "01",
+      "lurraldeaterritorio" : "Araba/Álava",
+      "hurrenkeraorden" : "24"
+    }
+  }, {
+    "id" : 5,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.5462971475842004, 42.90253141016218 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2578",
+      "laginketapuntuapuntodemuestreo" : "PM1-GARAIO 2-EMBALSE ULLIBARRI GAMBOA ELBURGO/BURGELU ",
+      "aekodeacodigoccaa" : "CPV01021A1",
+      "eurostatkodeacodigoeurostat" : "ES21100021C01021A1",
+      "bainueremuazonadebano" : "EMBALSE ULLIBARRI GAMBOA ELBURGO/BURGELU-GARAIO 2",
+      "bgmsckodeacodigomsczb" : "2117",
+      "eustatkodeacodigoeustat" : "1021",
+      "udalerriamunicipio" : "Elburgo/Burgelu",
+      "lurraldearenkodeacodigoterritorio" : "01",
+      "lurraldeaterritorio" : "Araba/Álava",
+      "hurrenkeraorden" : "6"
+    }
+  }, {
+    "id" : 6,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.8074046613369896, 43.430852024389615 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "597",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE BAKIO PM1-CENTRO",
+      "aekodeacodigoccaa" : "MPV48012A1",
+      "eurostatkodeacodigoeurostat" : "ES21300012M48012A1",
+      "bainueremuazonadebano" : "PLAYA DE BAKIO ",
+      "bgmsckodeacodigomsczb" : "539",
+      "eustatkodeacodigoeustat" : "48012",
+      "udalerriamunicipio" : "Bakio",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "28"
+    }
+  }, {
+    "id" : 7,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.8099738296038783, 43.43109043700406 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2494",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE BAKIO PM2-IZQUIERDA",
+      "aekodeacodigoccaa" : "MPV48012A2",
+      "eurostatkodeacodigoeurostat" : "ES21300012M48012A2",
+      "bainueremuazonadebano" : "PLAYA DE BAKIO ",
+      "bgmsckodeacodigomsczb" : "539",
+      "eustatkodeacodigoeustat" : "48012",
+      "udalerriamunicipio" : "Bakio",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "47"
+    }
+  }, {
+    "id" : 8,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.959609782122028, 43.413088269072986 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2484",
+      "laginketapuntuapuntodemuestreo" : "PLAYA MURIOLA PM1",
+      "aekodeacodigoccaa" : "MPV48014A1",
+      "eurostatkodeacodigoeurostat" : "ES21300014M48014A1",
+      "bainueremuazonadebano" : "PLAYA MURIOLA",
+      "bgmsckodeacodigomsczb" : "2035",
+      "eustatkodeacodigoeustat" : "48014",
+      "udalerriamunicipio" : "Barrika",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "5"
+    }
+  }, {
+    "id" : 9,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.729588074345074, 43.42587713397209 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "598",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ARITZATXU PM1",
+      "aekodeacodigoccaa" : "MPV48017A1",
+      "eurostatkodeacodigoeurostat" : "ES21300017M48017A1",
+      "bainueremuazonadebano" : "PLAYA DE ARITZATXU",
+      "bgmsckodeacodigomsczb" : "540",
+      "eustatkodeacodigoeustat" : "48017",
+      "udalerriamunicipio" : "Bermeo",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "13"
+    }
+  }, {
+    "id" : 10,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.6878826715270114, 43.38683570858349 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2698",
+      "laginketapuntuapuntodemuestreo" : "PLAYA SAN ANTONIO PM1",
+      "aekodeacodigoccaa" : "MPV48021A1",
+      "eurostatkodeacodigoeurostat" : "ES21300021M48021A1",
+      "bainueremuazonadebano" : "PLAYA SAN ANTONIO",
+      "bgmsckodeacodigomsczb" : "2212",
+      "eustatkodeacodigoeustat" : "48021",
+      "udalerriamunicipio" : "Busturia",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "27"
+    }
+  }, {
+    "id" : 11,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.5826612825802244, 43.38581580106832 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "606",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE EA PM1-MAR",
+      "aekodeacodigoccaa" : "MPV48028A1",
+      "eurostatkodeacodigoeurostat" : "ES21300048M48028A1",
+      "bainueremuazonadebano" : "PLAYA DE EA",
+      "bgmsckodeacodigomsczb" : "545",
+      "eustatkodeacodigoeustat" : "48028",
+      "udalerriamunicipio" : "Ea",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "49"
+    }
+  }, {
+    "id" : 12,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -3.0199292595977583, 43.35568107961019 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "605",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ARRIGUNAGA PM1-CENTRO",
+      "aekodeacodigoccaa" : "MPV48044C1",
+      "eurostatkodeacodigoeurostat" : "ES21300044M48044C1",
+      "bainueremuazonadebano" : "PLAYA DE ARRIGUNAGA",
+      "bgmsckodeacodigomsczb" : "544",
+      "eustatkodeacodigoeustat" : "48044",
+      "udalerriamunicipio" : "Getxo",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "22"
+    }
+  }, {
+    "id" : 13,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -3.0164190992662645, 43.380777203543566 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "604",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE AZKORRI PM1-CENTRO",
+      "aekodeacodigoccaa" : "MPV48044B1",
+      "eurostatkodeacodigoeurostat" : "ES21300044M48044B1",
+      "bainueremuazonadebano" : "PLAYA DE AZKORRI (GORRONDATXE)",
+      "bgmsckodeacodigomsczb" : "543",
+      "eustatkodeacodigoeustat" : "48044",
+      "udalerriamunicipio" : "Getxo",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "11"
+    }
+  }, {
+    "id" : 14,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -3.0143731532528464, 43.34270637218469 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "602",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE EREAGA PM1-CENTRO",
+      "aekodeacodigoccaa" : "MPV48044A1",
+      "eurostatkodeacodigoeurostat" : "ES21300044M48044A1",
+      "bainueremuazonadebano" : "PLAYA DE EREAGA",
+      "bgmsckodeacodigomsczb" : "542",
+      "eustatkodeacodigoeustat" : "48044",
+      "udalerriamunicipio" : "Getxo",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "43"
+    }
+  }, {
+    "id" : 15,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -3.015211739270471, 43.341256531124664 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "603",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE EREAGA PM2-IZQUIERDA",
+      "aekodeacodigoccaa" : "MPV48044A2",
+      "eurostatkodeacodigoeurostat" : "ES21300044M48044A2",
+      "bainueremuazonadebano" : "PLAYA DE EREAGA",
+      "bgmsckodeacodigomsczb" : "542",
+      "eustatkodeacodigoeustat" : "48044",
+      "udalerriamunicipio" : "Getxo",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "21"
+    }
+  }, {
+    "id" : 16,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -3.0179957183959694, 43.32695688129518 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2150",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE LAS ARENAS PM1-CENTRO",
+      "aekodeacodigoccaa" : "MPV48044D1",
+      "eurostatkodeacodigoeurostat" : "ES21300044M48044D1",
+      "bainueremuazonadebano" : "PLAYA DE LAS ARENAS",
+      "bgmsckodeacodigomsczb" : "1775",
+      "eustatkodeacodigoeustat" : "48044",
+      "udalerriamunicipio" : "Getxo",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "1"
+    }
+  }, {
+    "id" : 17,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.946820960148586, 43.4185307194459 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "599",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE GORLIZ PM1-DERECHA",
+      "aekodeacodigoccaa" : "MPV48043A1",
+      "eurostatkodeacodigoeurostat" : "ES21300043M48043A1",
+      "bainueremuazonadebano" : "PLAYA DE GORLIZ",
+      "bgmsckodeacodigomsczb" : "541",
+      "eustatkodeacodigoeustat" : "48043",
+      "udalerriamunicipio" : "Gorliz",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "48"
+    }
+  }, {
+    "id" : 18,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.945130205293389, 43.41677405676966 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "600",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE GORLIZ PM2-CENTRO",
+      "aekodeacodigoccaa" : "MPV48043A2",
+      "eurostatkodeacodigoeurostat" : "ES21300043M48043A2",
+      "bainueremuazonadebano" : "PLAYA DE GORLIZ",
+      "bgmsckodeacodigomsczb" : "541",
+      "eustatkodeacodigoeustat" : "48043",
+      "udalerriamunicipio" : "Gorliz",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "31"
+    }
+  }, {
+    "id" : 19,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.94549152090578, 43.413325531093584 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "601",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE GORLIZ PM3-IZQUIERDA",
+      "aekodeacodigoccaa" : "MPV48043A3",
+      "eurostatkodeacodigoeurostat" : "ES21300043M48043A3",
+      "bainueremuazonadebano" : "PLAYA DE GORLIZ",
+      "bgmsckodeacodigomsczb" : "541",
+      "eustatkodeacodigoeustat" : "48043",
+      "udalerriamunicipio" : "Gorliz",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "23"
+    }
+  }, {
+    "id" : 20,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.655612066887556, 43.410307734806096 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "609",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE LAGA PM1-DERECHA",
+      "aekodeacodigoccaa" : "MPV48048B1",
+      "eurostatkodeacodigoeurostat" : "ES21300048M48048B1",
+      "bainueremuazonadebano" : "PLAYA DE LAGA",
+      "bgmsckodeacodigomsczb" : "547",
+      "eustatkodeacodigoeustat" : "48048",
+      "udalerriamunicipio" : "Ibarrangelu",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "9"
+    }
+  }, {
+    "id" : 21,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.6604939671059413, 43.40973704393365 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "610",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE LAGA PM2-CENTRO",
+      "aekodeacodigoccaa" : "MPV48048B2",
+      "eurostatkodeacodigoeurostat" : "ES21300048M48048B2",
+      "bainueremuazonadebano" : "PLAYA DE LAGA",
+      "bgmsckodeacodigomsczb" : "547",
+      "eustatkodeacodigoeustat" : "48048",
+      "udalerriamunicipio" : "Ibarrangelu",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "25"
+    }
+  }, {
+    "id" : 22,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.6878768170145855, 43.40481759427771 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "607",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE LAIDA PM1-MAR",
+      "aekodeacodigoccaa" : "MPV48048A1",
+      "eurostatkodeacodigoeurostat" : "ES21300048M48048A1",
+      "bainueremuazonadebano" : "PLAYA DE LAIDA ",
+      "bgmsckodeacodigomsczb" : "546",
+      "eustatkodeacodigoeustat" : "48048",
+      "udalerriamunicipio" : "Ibarrangelu",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "41"
+    }
+  }, {
+    "id" : 23,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.6882105715929088, 43.3975339053681 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "608",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE LAIDA PM2- RIA",
+      "aekodeacodigoccaa" : "MPV48048A2",
+      "eurostatkodeacodigoeurostat" : "ES21300048M48048A2",
+      "bainueremuazonadebano" : "PLAYA DE LAIDA ",
+      "bgmsckodeacodigomsczb" : "546",
+      "eustatkodeacodigoeustat" : "48048",
+      "udalerriamunicipio" : "Ibarrangelu",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "15"
+    }
+  }, {
+    "id" : 24,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.545172504641129, 43.37337274044496 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "611",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE OGELLA PM1-OGEIA",
+      "aekodeacodigoccaa" : "MPV48049A1",
+      "eurostatkodeacodigoeurostat" : "ES21300049M48049A1",
+      "bainueremuazonadebano" : "PLAYA DE OGELLA (OGEIA)",
+      "bgmsckodeacodigomsczb" : "548",
+      "eustatkodeacodigoeustat" : "48049",
+      "udalerriamunicipio" : "Ispaster",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "39"
+    }
+  }, {
+    "id" : 25,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.5004479183745776, 43.36327218691839 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "612",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ISUNTZA PM1-CENTRO",
+      "aekodeacodigoccaa" : "MPV48057A1",
+      "eurostatkodeacodigoeurostat" : "ES21300057M48057A1",
+      "bainueremuazonadebano" : "PLAYA DE ISUNTZA",
+      "bgmsckodeacodigomsczb" : "549",
+      "eustatkodeacodigoeustat" : "48057",
+      "udalerriamunicipio" : "Lekeitio",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "34"
+    }
+  }, {
+    "id" : 26,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.8925051418606373, 43.432674520198084 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2485",
+      "laginketapuntuapuntodemuestreo" : "PLAYA ARMINTZA PM1",
+      "aekodeacodigoccaa" : "MPV48056A1",
+      "eurostatkodeacodigoeurostat" : "ES21300056M48056A1",
+      "bainueremuazonadebano" : "PLAYA ARMINTZA (ARMINTZEKOALDE)",
+      "bgmsckodeacodigomsczb" : "2036",
+      "eustatkodeacodigoeustat" : "48056",
+      "udalerriamunicipio" : "Lemoiz",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "12"
+    }
+  }, {
+    "id" : 27,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.4940290941675114, 43.36341505531996 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "613",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE KARRASPIO PM1-MAR",
+      "aekodeacodigoccaa" : "MPV48063A1",
+      "eurostatkodeacodigoeurostat" : "ES21300063M48063A1",
+      "bainueremuazonadebano" : "PLAYA DE KARRASPIO",
+      "bgmsckodeacodigomsczb" : "550",
+      "eustatkodeacodigoeustat" : "48063",
+      "udalerriamunicipio" : "Mendexa",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "50"
+    }
+  }, {
+    "id" : 28,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.498199949533318, 43.36199271175833 ]
+    },
+    "properties" : {
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE KARRASPIO PM2-RIA",
+      "aekodeacodigoccaa" : "MPV48063A2",
+      "eurostatkodeacodigoeurostat" : "ES21300063M48063A2",
+      "bainueremuazonadebano" : "PLAYA DE KARRASPIO",
+      "bgmsckodeacodigomsczb" : "550",
+      "eustatkodeacodigoeustat" : "48063",
+      "udalerriamunicipio" : "Mendexa",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "35"
+    }
+  }, {
+    "id" : 29,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.697338807213961, 43.40444683161223 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "614",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE LAIDATXU PM1",
+      "aekodeacodigoccaa" : "MPV48068A1",
+      "eurostatkodeacodigoeurostat" : "ES21300068M48068A1",
+      "bainueremuazonadebano" : "PLAYA DE LAIDATXU",
+      "bgmsckodeacodigomsczb" : "551",
+      "eustatkodeacodigoeustat" : "48068",
+      "udalerriamunicipio" : "Mundaka",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "26"
+    }
+  }, {
+    "id" : 30,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -3.120436798012075, 43.34814564204726 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2311",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE LA ARENA- MUSKIZ PM2-IZQUIERDA",
+      "aekodeacodigoccaa" : "MPV48071A2",
+      "eurostatkodeacodigoeurostat" : "ES21300071M48071A2",
+      "bainueremuazonadebano" : "PLAYA LA ARENA - MUSKIZ",
+      "bgmsckodeacodigomsczb" : "1904",
+      "eustatkodeacodigoeustat" : "48071",
+      "udalerriamunicipio" : "Muskiz",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "8"
+    }
+  }, {
+    "id" : 31,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -3.116860468038979, 43.3491128376667 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2310",
+      "laginketapuntuapuntodemuestreo" : "PLAYA LA ARENA - MUSKIZ PM1-CENTRO",
+      "aekodeacodigoccaa" : "MPV48071A1",
+      "eurostatkodeacodigoeurostat" : "ES21300071M48071A1",
+      "bainueremuazonadebano" : "PLAYA LA ARENA - MUSKIZ",
+      "bgmsckodeacodigomsczb" : "1904",
+      "eustatkodeacodigoeustat" : "48071",
+      "udalerriamunicipio" : "Muskiz",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "7"
+    }
+  }, {
+    "id" : 32,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.4182026400920633, 43.32330850314041 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "615",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ARRIGORRI PM1",
+      "aekodeacodigoccaa" : "MPV48073A1",
+      "eurostatkodeacodigoeurostat" : "ES21300073M48073A1",
+      "bainueremuazonadebano" : "PLAYA DE ARRIGORRI ",
+      "bgmsckodeacodigomsczb" : "552",
+      "eustatkodeacodigoeustat" : "48073",
+      "udalerriamunicipio" : "Ondarroa",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "44"
+    }
+  }, {
+    "id" : 33,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.946629625285359, 43.41134509132706 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "618",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE PLENTZIA PM1-CENTRO",
+      "aekodeacodigoccaa" : "MPV48077A1",
+      "eurostatkodeacodigoeurostat" : "ES21300077M48077A1",
+      "bainueremuazonadebano" : "PLAYA DE PLENTZIA",
+      "bgmsckodeacodigomsczb" : "555",
+      "eustatkodeacodigoeustat" : "48077",
+      "udalerriamunicipio" : "Plentzia",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "29"
+    }
+  }, {
+    "id" : 34,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.9936535779095585, 43.39032295643343 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "621",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ARRIATERA-ATXABIRIBIL PM1-DERECHA",
+      "aekodeacodigoccaa" : "MPV48085B1",
+      "eurostatkodeacodigoeurostat" : "ES21300085M48085B1",
+      "bainueremuazonadebano" : "PLAYA DE ARRIATERA-ATXABIRIBIL",
+      "bgmsckodeacodigomsczb" : "557",
+      "eustatkodeacodigoeustat" : "48085",
+      "udalerriamunicipio" : "Sopela",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "14"
+    }
+  }, {
+    "id" : 35,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.9965305524586787, 43.38866625644969 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "622",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ARRIATERA-ATXABIRIBIL PM2-CENTRO",
+      "aekodeacodigoccaa" : "MPV48085B2",
+      "eurostatkodeacodigoeurostat" : "ES21300085M48085B2",
+      "bainueremuazonadebano" : "PLAYA DE ARRIATERA-ATXABIRIBIL",
+      "bgmsckodeacodigomsczb" : "557",
+      "eustatkodeacodigoeustat" : "48085",
+      "udalerriamunicipio" : "Sopela",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "4"
+    }
+  }, {
+    "id" : 36,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.999370329636481, 43.3871355461193 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "623",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ARRIATERA-ATXABIRIBIL PM3-IZQUIERDA",
+      "aekodeacodigoccaa" : "MPV48085B3",
+      "eurostatkodeacodigoeurostat" : "ES21300085M48085B3",
+      "bainueremuazonadebano" : "PLAYA DE ARRIATERA-ATXABIRIBIL",
+      "bgmsckodeacodigomsczb" : "557",
+      "eustatkodeacodigoeustat" : "48085",
+      "udalerriamunicipio" : "Sopela",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "40"
+    }
+  }, {
+    "id" : 37,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -3.0041729822191914, 43.38528054874798 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "619",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE BARINATXE PM1-SOLANDOTES DERECHA",
+      "aekodeacodigoccaa" : "MPV48085A1",
+      "eurostatkodeacodigoeurostat" : "ES21300085M48085A1",
+      "bainueremuazonadebano" : "PLAYA DE BARINATXE - SOLANDOTES",
+      "bgmsckodeacodigomsczb" : "556",
+      "eustatkodeacodigoeustat" : "48085",
+      "udalerriamunicipio" : "Sopela",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "2"
+    }
+  }, {
+    "id" : 38,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -3.005605051973213, 43.38443406616594 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "620",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE BARINATXE PM2-SOLANDOTES CENTRO",
+      "aekodeacodigoccaa" : "MPV48085A2",
+      "eurostatkodeacodigoeurostat" : "ES21300085M48085A2",
+      "bainueremuazonadebano" : "PLAYA DE BARINATXE - SOLANDOTES",
+      "bgmsckodeacodigomsczb" : "556",
+      "eustatkodeacodigoeustat" : "48085",
+      "udalerriamunicipio" : "Sopela",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "38"
+    }
+  }, {
+    "id" : 39,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.6950221126743563, 43.39358130680967 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "617",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE TOÑA- PM 1",
+      "aekodeacodigoccaa" : "MPV48076B1",
+      "eurostatkodeacodigoeurostat" : "ES21300076M48076B1",
+      "bainueremuazonadebano" : "PLAYA DE TOÑA ",
+      "bgmsckodeacodigomsczb" : "554",
+      "eustatkodeacodigoeustat" : "48076",
+      "udalerriamunicipio" : "Sukarrieta",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "10"
+    }
+  }, {
+    "id" : 40,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -3.11358156929323, 43.350836007342096 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2291",
+      "laginketapuntuapuntodemuestreo" : "PLAYA LA ARENA - ZIERBENA PM1-DERECHA",
+      "aekodeacodigoccaa" : "MPV48913B1",
+      "eurostatkodeacodigoeurostat" : "ES21300913M48913B1",
+      "bainueremuazonadebano" : "PLAYA LA ARENA - ZIERBENA",
+      "bgmsckodeacodigomsczb" : "1887",
+      "eustatkodeacodigoeustat" : "48913",
+      "udalerriamunicipio" : "Zierbena",
+      "lurraldearenkodeacodigoterritorio" : "48",
+      "lurraldeaterritorio" : "Bizkaia",
+      "hurrenkeraorden" : "30"
+    }
+  }, {
+    "id" : 41,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.351151866794046, 43.29951790577126 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "571",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE DEBA PM1",
+      "aekodeacodigoccaa" : "MPV20029A1",
+      "eurostatkodeacodigoeurostat" : "ES21200029M20029A1",
+      "bainueremuazonadebano" : "PLAYA DE DEBA",
+      "bgmsckodeacodigomsczb" : "523",
+      "eustatkodeacodigoeustat" : "20029",
+      "udalerriamunicipio" : "Deba",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "20"
+    }
+  }, {
+    "id" : 42,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -1.9729477932607924, 43.328686097842564 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "581",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE  GROS/LA ZURRIOLA PM1-DERECHA / ULIA ",
+      "aekodeacodigoccaa" : "MPV20069A1",
+      "eurostatkodeacodigoeurostat" : "ES21200069M20069A1",
+      "bainueremuazonadebano" : "PLAYA DE GROS / LA ZURRIOLA ",
+      "bgmsckodeacodigomsczb" : "532",
+      "eustatkodeacodigoeustat" : "20069",
+      "udalerriamunicipio" : "Donostia / San Sebastián",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "61"
+    }
+  }, {
+    "id" : 43,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -1.9756298788291773, 43.32689124623783 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "582",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE  GROS/LA ZURRIOLA PM2-CENTRO",
+      "aekodeacodigoccaa" : "MPV20069A2",
+      "eurostatkodeacodigoeurostat" : "ES21200069M20069A2",
+      "bainueremuazonadebano" : "PLAYA DE GROS / LA ZURRIOLA ",
+      "bgmsckodeacodigomsczb" : "532",
+      "eustatkodeacodigoeustat" : "20069",
+      "udalerriamunicipio" : "Donostia / San Sebastián",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "60"
+    }
+  }, {
+    "id" : 44,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -1.9797529131083997, 43.32742334818341 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "583",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE  GROS/LA ZURRIOLA PM3-IZDA/URUMEA",
+      "aekodeacodigoccaa" : "MPV20069A3",
+      "eurostatkodeacodigoeurostat" : "ES21200069M20069A3",
+      "bainueremuazonadebano" : "PLAYA DE GROS / LA ZURRIOLA ",
+      "bgmsckodeacodigomsczb" : "532",
+      "eustatkodeacodigoeustat" : "20069",
+      "udalerriamunicipio" : "Donostia / San Sebastián",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "56"
+    }
+  }, {
+    "id" : 45,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -1.9903816069810352, 43.31646014775311 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "584",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE  LA CONCHA PM1-CENTRO",
+      "aekodeacodigoccaa" : "MPV20069B1",
+      "eurostatkodeacodigoeurostat" : "ES21200069M20069B1",
+      "bainueremuazonadebano" : "PLAYA DE LA CONCHA (KONTXA)",
+      "bgmsckodeacodigomsczb" : "533",
+      "eustatkodeacodigoeustat" : "20069",
+      "udalerriamunicipio" : "Donostia / San Sebastián",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "59"
+    }
+  }, {
+    "id" : 46,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -1.9972009401839204, 43.315727746564505 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "585",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE  LA CONCHA PM2- IZDA PICO DEL LORO ",
+      "aekodeacodigoccaa" : "MPV20069B2",
+      "eurostatkodeacodigoeurostat" : "ES21200069M20069B2",
+      "bainueremuazonadebano" : "PLAYA DE LA CONCHA (KONTXA)",
+      "bgmsckodeacodigomsczb" : "533",
+      "eustatkodeacodigoeustat" : "20069",
+      "udalerriamunicipio" : "Donostia / San Sebastián",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "57"
+    }
+  }, {
+    "id" : 47,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -1.9871816163659115, 43.31979053412576 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "586",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE  LA CONCHA PM3-DCHA NAUTICO",
+      "aekodeacodigoccaa" : "MPV20069B3",
+      "eurostatkodeacodigoeurostat" : "ES21200069M20069B3",
+      "bainueremuazonadebano" : "PLAYA DE LA CONCHA (KONTXA)",
+      "bgmsckodeacodigomsczb" : "533",
+      "eustatkodeacodigoeustat" : "20069",
+      "udalerriamunicipio" : "Donostia / San Sebastián",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "58"
+    }
+  }, {
+    "id" : 48,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.0013195340200114, 43.317249528096745 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "587",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ONDARRETA PM1-CENTRO",
+      "aekodeacodigoccaa" : "MPV20069C1",
+      "eurostatkodeacodigoeurostat" : "ES21200069M20069C1",
+      "bainueremuazonadebano" : "PLAYA DE ONDARRETA",
+      "bgmsckodeacodigomsczb" : "534",
+      "eustatkodeacodigoeustat" : "20069",
+      "udalerriamunicipio" : "Donostia / San Sebastián",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "62"
+    }
+  }, {
+    "id" : 49,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.0036214749630616, 43.31826010122745 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "588",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ONDARRETA PM2-IZDA/ TENIS ",
+      "aekodeacodigoccaa" : "MPV20069C2",
+      "eurostatkodeacodigoeurostat" : "ES21200069M20069C2",
+      "bainueremuazonadebano" : "PLAYA DE ONDARRETA",
+      "bgmsckodeacodigomsczb" : "534",
+      "eustatkodeacodigoeustat" : "20069",
+      "udalerriamunicipio" : "Donostia / San Sebastián",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "63"
+    }
+  }, {
+    "id" : 50,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.2061579191550744, 43.30397921020424 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "575",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE GAZTETAPE PM1",
+      "aekodeacodigoccaa" : "MPV20039B1",
+      "eurostatkodeacodigoeurostat" : "ES21200039M20039B1",
+      "bainueremuazonadebano" : "PLAYA DE GAZTETAPE",
+      "bgmsckodeacodigomsczb" : "526",
+      "eustatkodeacodigoeustat" : "20039",
+      "udalerriamunicipio" : "Getaria",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "46"
+    }
+  }, {
+    "id" : 51,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.2016289911865554, 43.30239890314993 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "574",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE MALKORBE PM1",
+      "aekodeacodigoccaa" : "MPV20039A1",
+      "eurostatkodeacodigoeurostat" : "ES21200039M20039A1",
+      "bainueremuazonadebano" : "PLAYA DE MALKORBE",
+      "bgmsckodeacodigomsczb" : "525",
+      "eustatkodeacodigoeustat" : "20039",
+      "udalerriamunicipio" : "Getaria",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "36"
+    }
+  }, {
+    "id" : 52,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -1.7916249611883612, 43.37872538402113 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "572",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE  HONDARRIBIA PM1-DERECHA",
+      "aekodeacodigoccaa" : "MPVMPV20036A1",
+      "eurostatkodeacodigoeurostat" : "ES21200036M20036A1",
+      "bainueremuazonadebano" : "PLAYA DE HONDARRIBIA",
+      "bgmsckodeacodigomsczb" : "524",
+      "eustatkodeacodigoeustat" : "20036",
+      "udalerriamunicipio" : "Hondarribia",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "16"
+    }
+  }, {
+    "id" : 53,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -1.7942898326496712, 43.380050143287555 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "573",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE  HONDARRIBIA PM2-CENTRO",
+      "aekodeacodigoccaa" : "MPV20036A2",
+      "eurostatkodeacodigoeurostat" : "ES21200036M20036A2",
+      "bainueremuazonadebano" : "PLAYA DE HONDARRIBIA",
+      "bgmsckodeacodigomsczb" : "524",
+      "eustatkodeacodigoeustat" : "20036",
+      "udalerriamunicipio" : "Hondarribia",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "17"
+    }
+  }, {
+    "id" : 54,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.380163903539001, 43.311393756323724 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2515",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE MUTRIKU (ONDAR GAIN) PM1",
+      "aekodeacodigoccaa" : "MPV20056E1",
+      "eurostatkodeacodigoeurostat" : "ES21200056M20056E1",
+      "bainueremuazonadebano" : "PLAYA DE MUTRIKU (ONDAR GAIN)",
+      "bgmsckodeacodigomsczb" : "2059",
+      "eustatkodeacodigoeustat" : "20056",
+      "udalerriamunicipio" : "Mutriku",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "51"
+    }
+  }, {
+    "id" : 55,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.3815202448483777, 43.310185481887665 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "2516",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE MUTRIKU (PUERTO) PM1",
+      "aekodeacodigoccaa" : "MPV20056F1",
+      "eurostatkodeacodigoeurostat" : "ES21200056M20056F1",
+      "bainueremuazonadebano" : "PLAYA DE MUTRIKU (PUERTO)",
+      "bgmsckodeacodigomsczb" : "2060",
+      "eustatkodeacodigoeustat" : "20056",
+      "udalerriamunicipio" : "Mutriku",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "42"
+    }
+  }, {
+    "id" : 56,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.3561774674866305, 43.301113101330735 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "576",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ONDARBELTZ PM1",
+      "aekodeacodigoccaa" : "MPV20056A1",
+      "eurostatkodeacodigoeurostat" : "ES21200056M20056A1",
+      "bainueremuazonadebano" : "PLAYA DE ONDARBELTZ",
+      "bgmsckodeacodigomsczb" : "527",
+      "eustatkodeacodigoeustat" : "20056",
+      "udalerriamunicipio" : "Mutriku",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "45"
+    }
+  }, {
+    "id" : 57,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.410298159746969, 43.32189933032338 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "578",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE SATURRARÁN PM1",
+      "aekodeacodigoccaa" : "MPV20056D1",
+      "eurostatkodeacodigoeurostat" : "ES21200056M20056D1",
+      "bainueremuazonadebano" : "PLAYA DE SATURRARÁN",
+      "bgmsckodeacodigomsczb" : "529",
+      "eustatkodeacodigoeustat" : "20056",
+      "udalerriamunicipio" : "Mutriku",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "37"
+    }
+  }, {
+    "id" : 58,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.1283541140747757, 43.289608753319726 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "579",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ANTILLA PM1",
+      "aekodeacodigoccaa" : "MPV20061A1",
+      "eurostatkodeacodigoeurostat" : "ES21200061M20061A1",
+      "bainueremuazonadebano" : "PLAYA DE ANTILLA",
+      "bgmsckodeacodigomsczb" : "530",
+      "eustatkodeacodigoeustat" : "20061",
+      "udalerriamunicipio" : "Orio",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "55"
+    }
+  }, {
+    "id" : 59,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.1551475815408216, 43.29083632075183 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "589",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ZARAUTZ PM1-250 m REGATA SAN PELAIO",
+      "aekodeacodigoccaa" : "MPV20079A1",
+      "eurostatkodeacodigoeurostat" : "ES21200079M20079A1",
+      "bainueremuazonadebano" : "PLAYA DE ZARAUTZ ",
+      "bgmsckodeacodigomsczb" : "535",
+      "eustatkodeacodigoeustat" : "20079",
+      "udalerriamunicipio" : "Zarautz",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "54"
+    }
+  }, {
+    "id" : 60,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.1613775253030765, 43.28958550960706 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "590",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ZARAUTZ PM2-500 m REGATA SAN PELAIO",
+      "aekodeacodigoccaa" : "MPV20079A2",
+      "eurostatkodeacodigoeurostat" : "ES21200079M20079A2",
+      "bainueremuazonadebano" : "PLAYA DE ZARAUTZ ",
+      "bgmsckodeacodigomsczb" : "535",
+      "eustatkodeacodigoeustat" : "20079",
+      "udalerriamunicipio" : "Zarautz",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "53"
+    }
+  }, {
+    "id" : 61,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.1702960296200375, 43.28911928180075 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "591",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ZARAUTZ PM3-CENTRO",
+      "aekodeacodigoccaa" : "MPV20079A3",
+      "eurostatkodeacodigoeurostat" : "ES21200079M20079A3",
+      "bainueremuazonadebano" : "PLAYA DE ZARAUTZ ",
+      "bgmsckodeacodigomsczb" : "535",
+      "eustatkodeacodigoeustat" : "20079",
+      "udalerriamunicipio" : "Zarautz",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "52"
+    }
+  }, {
+    "id" : 62,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.261176366901947, 43.300601935614594 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "593",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE ITZURUN PM1",
+      "aekodeacodigoccaa" : "MPV20081B1",
+      "eurostatkodeacodigoeurostat" : "ES21200081M20081B1",
+      "bainueremuazonadebano" : "PLAYA DE ITZURUN",
+      "bgmsckodeacodigomsczb" : "537",
+      "eustatkodeacodigoeustat" : "20081",
+      "udalerriamunicipio" : "Zumaia",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "18"
+    }
+  }, {
+    "id" : 63,
+    "type" : "Feature",
+    "geometry" : {
+      "type" : "Point",
+      "coordinates" : [ -2.2461527155103425, 43.30316925596255 ]
+    },
+    "properties" : {
+      "laginketapuntuarenkodeacodigodelpuntodemuestreo" : "592",
+      "laginketapuntuapuntodemuestreo" : "PLAYA DE SANTIAGO PM1",
+      "aekodeacodigoccaa" : "MPV20081A1",
+      "eurostatkodeacodigoeurostat" : "ES21200081M20081A1",
+      "bainueremuazonadebano" : "PLAYA DE SANTIAGO",
+      "bgmsckodeacodigomsczb" : "536",
+      "eustatkodeacodigoeustat" : "20081",
+      "udalerriamunicipio" : "Zumaia",
+      "lurraldearenkodeacodigoterritorio" : "20",
+      "lurraldeaterritorio" : "Gipuzkoa",
+      "hurrenkeraorden" : "19"
+    }
+  } ]
