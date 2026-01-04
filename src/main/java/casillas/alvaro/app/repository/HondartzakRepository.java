@@ -9,5 +9,7 @@ import casillas.alvaro.app.domain.Hondartzak;
 public interface HondartzakRepository extends MongoRepository<Hondartzak, String> {
 	
 	List<Hondartzak> findByPropertiesLurraldeaterritorio(String name);
+	
+	List<Hondartzak> findByPropertiesUdalerriamunicipio(String name);
 
 }
